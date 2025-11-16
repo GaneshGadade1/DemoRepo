@@ -1,0 +1,17 @@
+User clicks "Save Student"
+↓
+DispatcherServlet receives POST /save
+↓
+HandlerMapping finds StudentController.saveStudent()
+↓
+Controller calls Service.saveStudent()
+↓
+Service calls Repository.save()
+↓
+Data saved in DB
+↓
+Controller returns "redirect:/"
+↓
+ViewResolver finds list-students.jsp
+↓
+JSP shows updated student list to user

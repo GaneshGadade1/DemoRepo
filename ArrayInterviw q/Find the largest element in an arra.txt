@@ -1,0 +1,85 @@
+Find the largest element in an array.
+
+Find the smallest element in an array.
+
+Find the sum of all elements in an array.
+
+Find the average of all elements in an array.
+
+Count even and odd numbers in an array.
+
+Reverse an array.
+
+Copy all elements of one array into another array.
+
+Find the second largest element in an array.
+
+Find the second smallest element in an array.
+
+Search an element in an array (Linear Search).
+
+⚙️ B. Intermediate Level (Logic + Conditions)
+
+Sort an array in ascending and descending order (without using built-in methods).
+
+Remove duplicate elements from an array.
+
+Count frequency of each element in an array.
+
+Find the maximum and minimum element in a single pass.
+
+Left rotate and right rotate an array by k positions.
+
+Find the missing number in a sequence (1 to n).
+
+Find all pairs of elements whose sum is equal to a given number.
+
+Move all zeros to the end of the array.
+
+Merge two sorted arrays into a single sorted array.
+
+Check if an array is sorted or not.
+
+🚀 C. Advanced / Logical Problems
+
+Find the subarray with the maximum sum (Kadane’s Algorithm).
+
+Find duplicate elements in an array without using extra space.
+
+Find intersection of two arrays.
+
+Find union of two arrays.
+
+Find common elements in three sorted arrays.
+
+Rearrange array elements: positive and negative numbers alternatively.
+
+Find the majority element (appears more than n/2 times).
+
+Find the element that appears once when all others appear twice (using XOR).
+
+Find the smallest and largest subarray sum.
+
+Find the median of two sorted arrays.
+
+💡 Bonus (Asked in Product Companies / Logical Rounds)
+
+Rotate array by one position clockwise / anticlockwise.
+
+Segregate 0s and 1s in a binary array.
+
+Find equilibrium index (sum of left = sum of right).
+
+Find the longest subarray with equal number of 0s and 1s.
+
+Find the maximum product subarray.
+
+Find the kth largest/smallest element in an array.
+
+Find the minimum number of jumps to reach end of array.
+
+Rearrange array such that a[i] = i (if possible).
+
+Find all leaders in an array (element greater than all elements to its right).
+
+Implement binary search on a sorted array.
